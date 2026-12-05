@@ -23,6 +23,12 @@
       "name": "Third",
       "url": "http://fun26.xyz",
       "enabled": true
+    },
+    {
+      "id": "server_4",
+      "name": "Fourth",
+      "url": "http://showplustv.info:80",
+      "enabled": true
     }
   ]
 }
