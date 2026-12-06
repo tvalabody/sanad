@@ -35,6 +35,12 @@
       "name": "Fifth",
       "url": "http://iqli.online",
       "enabled": true
+    },
+    {
+      "id": "server_6",
+      "name": "Sixth",
+      "url": "http://baqiramlive.site",
+      "enabled": true
     }
   ]
 }
