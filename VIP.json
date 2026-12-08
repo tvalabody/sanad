@@ -41,6 +41,12 @@
       "name": "Sixth",
       "url": "http://baqiramlive.site",
       "enabled": true
+    },
+    {
+      "id": "server_7",
+      "name": "Seventh",
+      "url": "http://km-in.org",
+      "enabled": true
     }
   ]
 }
