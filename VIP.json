@@ -47,6 +47,12 @@
       "name": "Seventh",
       "url": "http://km-in.org",
       "enabled": true
+    },
+    {
+      "id": "server_8",
+      "name": "Eighth",
+      "url": "http://golden-pro-it.com:8080",
+      "enabled": true
     }
   ]
 }
