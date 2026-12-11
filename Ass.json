@@ -1,0 +1,13 @@
+{
+  "ads_config": {
+    "enabled": true,
+    "ad_type": "web",
+    "ad_url": "https://asiafilm.org/4/9b692877edef46149a929a13052aa908",
+    "open_external": false,
+    "show_on_start": true,
+    "show_on_home": true,
+    "show_on_exit": false,
+    "auto_refresh": true,
+    "refresh_interval": 3600
+  }
+}
