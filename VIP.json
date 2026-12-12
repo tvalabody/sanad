@@ -53,6 +53,24 @@
       "name": "Eighth",
       "url": "http://golden-pro-it.com:8080",
       "enabled": true
+    },
+    {
+      "id": "server_9",
+      "name": "Ninth",
+      "url": "http://freezone657.site:2052/",
+      "enabled": true
+    },
+    {
+      "id": "server_10",
+      "name": "Tenth",
+      "url": "http://marveliptv.life:80",
+      "enabled": true
+    },
+    {
+      "id": "server_11",
+      "name": "Eleventh",
+      "url": "http://myhand.org:8080",
+      "enabled": true
     }
   ]
 }
