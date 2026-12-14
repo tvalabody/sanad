@@ -71,12 +71,6 @@
       "name": "Eleventh",
       "url": "http://myhand.org:8080",
       "enabled": true
-    },
-    {
-      "id": "server_12",
-      "name": "Twelfth",
-      "url": "http://foxbleu.org:8789",
-      "enabled": true
     }
   ]
 }
