@@ -71,12 +71,6 @@
         "name": "Eleventh",
         "url": "http://myhand.org:8080",
         "enabled": true
-      },
-      {
-        "id": "server_12",
-        "name": "New Server",
-        "url": "https://example.com",
-        "enabled": true
       }
     ]
   }
